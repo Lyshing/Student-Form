@@ -43,31 +43,9 @@ function setBirthDate(dob) {
 const formatter = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium' });
 
 const students = [
-    ['Maya Thompson', '2008-06-14', 'Female'],
-    ['Ethan Williams', '2009-02-23', 'Male'],
-    ['Sofia Martinez', '2007-11-08', 'Female'],
-    ['Noah Anderson', '2008-03-19', 'Male'],
-    ['Liam Chen', '2007-12-04', 'Male'],
-    ['Isabella Brown', '2008-01-31', 'Female'],
-    ['Oliver Davis', '2009-03-23', 'Male'],
-    ['Emma Wilson', '2008-07-11', 'Female'],
-    ['James Kim', '2007-10-15', 'Male'],
-    ['Grace Lee', '2009-05-21', 'Female'],
-    ['Leo Scott', '2008-12-02', 'Male'],
-    ['Harper Hall', '2008-10-11', 'Female'],
-    ['Lucas Patel', '2009-04-13', 'Male'],
-    ['Amelia Stone', '2007-08-12', 'Female'],
-    ['Chloe King', '2009-03-16', 'Female'],
-    ['Oscar Green', '2007-01-25', 'Male'],
-    ['Mia Lopez', '2008-09-02', 'Female'],
-    ['Elijah Adams', '2009-11-11', 'Male'],
-    ['Ella Garcia', '2007-12-20', 'Female'],
-    ['Kai Brooks', '2008-05-03', 'Male'],
-    ['Zoe Clark', '2009-08-30', 'Female'],
-    ['Henry Nguyen', '2008-07-19', 'Male'],
-    ['Lily Park', '2007-04-18', 'Female'],
-    ['Daniel Wright', '2008-02-09', 'Male'],
-    ['Aria James', '2009-10-26', 'Female']
+    ['Srey Tey', '2008-06-14', 'Female'],
+    ['Ban Sombat', '2009-02-23', 'Male'],
+    ['Davit', '2007-11-08', 'Female'],
 ];
 
 let nextId = 1001;
