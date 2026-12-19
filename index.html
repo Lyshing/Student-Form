@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="app.css">
+    <title>Student Management</title>
+</head>
+<body>
+    <header class="app-header">
+        <div class="project-name">
+            <h1>Student Management</h1>
+        </div>
+
+        <div class="card">
+            <div class="stat-icon">
+                <img src="icons/students.svg" alt="students">
+            </div>
+
+            <div class="students-info">
+                <span class="label">TOTAL STUDENTS</span>
+                <span class="number-of-students">27</span>
+            </div>
+        </div>
+    </header>
+    <main class="main-content">
+        <section class="student-form-section">
+            <div class="student-form-header">
+                <span class="eyebrows">NEW ENTRY</span>
+                <h2 class="section-title">Add a student</h2>
+                <p class="section-description">Enter their details to add them to your class.</p>
+            </div>
+            <form class="student-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" placeholder="e.g. Hong Lyshing" maxlength="80" required>
+                </div>
+                <fieldset class="form-group birth-date">
+                    <legend>Date of birth</legend>
+                    <div class="date-fields">
+                        <label>Month
+                            <select name="birthMonth" required>
+                                <option value="">Month</option>
+                            </select>
+                        </label>
+                        <label>Day
+                            <select name="birthDay" required>
+                                <option value="">Day</option>
+                            </select>
+                        </label>
+                        <label>Year
+                            <select name="birthYear" required>
+                                <option value="">Year</option>
+                            </select>
+                        </label>
+                    </div>
+                </fieldset>
+                    
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select name="gender" id="gender" required>
+                        <option value="" disabled selected>Select gender</option>
+                        <option>Female</option>
+                        <option>Male</option>
+                    </select>
+                </div>
+
+                <p role="status" hidden></p>
+                <button class="btn-submit" type="submit"><span aria-hidden="true">+</span>Add student</button>
+                <button type='button' class='cancel-edit' hidden>Cancel</button>
+            </form>
+        </section>
+
+        <section id="student-directory-section">
+            <div class="student-directory-header">
+                <h2 class="section-title">Student list</h2>
+                <p class="section-description">Your class at a glance</p>
+            </div>
+
+            <div class="table-container">
+                <table class="student-table">
+                    <thead class="table-header">
+                        <tr>
+                            <th>Student</th>
+                            <th>Student ID</th>
+                            <th>Date of birth</th>
+                            <th>Age</th>
+                            <th>Gender</th>
+                            <th aria-label='Actions'></th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-body"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <dialog id="delete-dialog" aria-labelledby="delete-title" aria-describedby="delete-description">
+        <div class="delete-panel">
+            <h2 id="delete-title">Delete this student?</h2>
+            <p id="delete-description">This will remove the student from your directory.<br>This action cannot be undone.</p>
+            <div class="delete-summary">
+                <span class="avatar" aria-hidden="true"></span>
+                <div><strong></strong><small></small></div>
+            </div>
+            <div class="delete-options">
+                <button type="button" autofocus>Keep</button>
+                <button type="button" id="confirm-delete">Delete</button>
+            </div>
+        </div>
+    </dialog>
+    <template id='edit-icon'><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pencil preview-icon"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg></template>
+    <template id='delete-icon'><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash preview-icon"><path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></template>
+    <script src="app.js"></script>
+</body>
+</html>
